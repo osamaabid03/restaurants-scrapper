@@ -1,4 +1,4 @@
-# Stockholm Halal Scraper
+# Stockholm Halal Restaurants Scraper
 
 This project is designed to scrape data on halal restaurants in Stockholm and export the information into a CSV file. 
 
